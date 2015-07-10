@@ -5,10 +5,9 @@
 
 - Free Desktop Notifications
 
-- [Growl for Windows](http://www.growlforwindows.com/)
+- Growl
 
-- [Snarl](http://snarl.fullphat.net/)
-
+- Snarl
 
 - Integrated notifications
 
@@ -16,9 +15,9 @@
 
 ## Secondary Backends ##
 
-- [Windows Phone - Supertoasty](http://supertoasty.com/)
-- [Android - Notify my Android](https://www.notifymyandroid.com/) 
-- [Android and IOS - Pushover] (https://pushover.net/)
+- Windows Phone - Supertoasty
+- Android - Notify my Android
+- Android and IOS - Pushover
 - Playback of sound filles
 
 # Screenshots

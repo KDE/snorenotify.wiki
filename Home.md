@@ -15,7 +15,7 @@
 
 ## Secondary Backends ##
 
-- Windows Phone - Supertoasty
+- Windows Phone - Toasty
 - Android - Notify my Android
 - Android and IOS - Pushover
 - Playback of sound filles

@@ -9,7 +9,7 @@
 
 - Snarl
 
-- Integrated notifications
+- [[Integrated notifications||Integrated-Notification-Backend]]
 
 - System Tray
 
@@ -25,8 +25,8 @@
 ### Windows 10
 [![Windows 10](http://patrick.von-reth.de/other/snore/wiki/screenshots/windows-toast-win10.png)](http://patrick.von-reth.de/other/snore/wiki/screenshots/windows-toast-win10.png)
 
-## Build in Snore backend
-[![Snore](http://patrick.von-reth.de/other/snore/wiki/screenshots/snore-win10.png)](http://patrick.von-reth.de/other/snore/wiki/screenshots/snore-win10.png)
+## Integrated notifications backend
+[![Integrated notifications backend](http://patrick.von-reth.de/other/snore/wiki/screenshots/snore-win10.png)](http://patrick.von-reth.de/other/snore/wiki/screenshots/snore-win10.png)
 
 # Security
 ## Backends

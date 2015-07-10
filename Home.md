@@ -9,7 +9,7 @@
 
 - Snarl
 
-- [[Integrated notifications||Integrated-Notification-Backend]]
+- [[Integrated notifications|Integrated-Notification-Backend]]
 
 - System Tray
 
